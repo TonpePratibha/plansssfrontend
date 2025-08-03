@@ -1,0 +1,18 @@
+.container{ 
+    max-width: 800px;
+     margin: 50px auto; 
+     padding: 20px; 
+     background-color: #f8f9fa; 
+     border-radius: 8px; 
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+     .custom-form .form-control { border-radius: 0.375rem; } 
+     .custom-form .form-check { display: inline-flex; align-items: center; } 
+     
+     .custom-form .form-check-input { margin-top: 0; } 
+     .custom-form input.form-control { box-shadow: none; border-color: #ced4da; } 
+     .custom-form { max-width: 900px; margin: 40px auto; padding: 20px; background: #f8f9fa; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } } 
+     .custom-form .btn.btn-danger { background-color: #dc3545; }  
+     .btn-danger { background-color: #dc3545 !important; border-color: #dc3545 !important; } 
+     .custom-form .btn.btn-secondary { background-color: #6c757d !important; border-color: #6c757d !important; color: #fff; } 
+     .custom-form .btn.btn-primary { background-color: #0d6efd !important; }
+     .custom-form .btn.btn-success { background-color: #198754 !important; }

@@ -1,0 +1,15 @@
+.container{ 
+    max-width: 800px;
+     margin: 50px auto;
+      padding: 20px; 
+      background-color: #f8f9fa; 
+      border-radius: 8px; 
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+      table { width: 100%; margin-top: 20px; } 
+      th { background-color: #dc3545; /* Red background */ color: white; text-align: center; } 
+td { text-align: center; } } 
+
+button.btn-sm {
+  padding: 4px 10px;
+  font-size: 0.875rem;
+}
